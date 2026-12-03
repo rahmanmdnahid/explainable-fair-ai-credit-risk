@@ -21,39 +21,29 @@ The project is an exploratory academic study. It is **not** a production credit-
 The human-participant study in question 5 is proposed future work only; it has not been conducted.
 
 ## Repository structure
-
-```text
-Explainable-Fair-AI-Credit-Risk/
-│
-├── data/
-│   ├── default_of_credit_card_clients.xls
-│   └── README.md
-│
-├── docs/
-│   ├── METHODOLOGY.md
-│   ├── RESEARCH_RESULTS.md
-│   ├── DATA_DICTIONARY.md
-│   └── COMMITTEE_DEFENSE_GUIDE.md
-│
-├── notebooks/
-│   ├── 01_research_walkthrough.ipynb
-│   └── README.md
-│
-├── reports/
-│   └── PROJECT_REPORT.md
-│
-├── results/
-│   ├── figures/
-│   └── tables/
-│
-├── src/
-│   └── run_analysis.py
-│
-├── .gitignore
-├── CITATION.cff
-├── requirements.txt
-└── README.md
-```
+1. Data
+  - default_of_credit_card_clients.xls
+  - README.md
+2. Documentation
+  - METHODOLOGY.md
+  - RESEARCH_RESULTS.md
+  - DATA_DICTIONARY.md
+  - COMMITTEE_DEFENSE_GUIDE.md
+3. Notebooks
+  - 01_research_walkthrough.ipynb
+  - README.md
+4. Reports
+  - PROJECT_REPORT.md
+5. Results
+  - Figures
+  - Tables
+6. Source Code
+  - run_analysis.py
+7. Root Files
+  - .gitignore
+  - CITATION.cff
+  - requirements.txt
+  - README.md
 
 ## Dataset
 
