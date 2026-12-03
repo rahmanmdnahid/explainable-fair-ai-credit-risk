@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this research repository, please cite the repository and the UCI dataset."
+title: "Explainable and Fair AI for Consumer Credit Risk Assessment"
+type: software
+authors:
+  - family-names: "Rahman"
+    given-names: "Md Nahid"
+    affiliation: "Independent Research Project"
+abstract: "An exploratory comparison of Logistic Regression and XGBoost for next-month credit-card default prediction, with calibration, subgroup error diagnostics, and SHAP analysis."
+keywords:
+  - Explainable AI
+  - Algorithmic Fairness
+  - Credit Risk
+  - Calibration
+  - SHAP
+  - Machine Learning
+license: "CC-BY-4.0"
